@@ -15,7 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Welcome to my GitHub profile!
+# Welcome to my GitHub profile!
+
 🎓 Computer Science student passionate about learning and building new things with code.
 
 💻 I'm interested in software development and building useful projects.  
