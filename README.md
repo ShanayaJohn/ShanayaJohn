@@ -14,3 +14,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Welcome to my GitHub profile!
+🎓 Computer Science student passionate about learning and building new things with code.
+
+💻 I'm interested in software development and building useful projects.  
+🌱 I’m currently learning more about data structures, algorithms, and Python.  
+
+---
+
+### 🛠️ Technologies I'm Learning
+- Python
+- Javascript
+- Typescript
+
+
+### 📂 Projects
+I’ll be adding more projects here soon!
+
+Thanks for visiting my profile!
